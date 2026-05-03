@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منال معروف | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #6c63ff;
+      --dark: #0f172a;
+      --light: #f8fafc;
+      --accent: #22c55e;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: var(--light);
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), #0ea5e9);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 { font-size: 2.8rem; }
+
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      background: var(--accent);
+      transition: 0.3s;
+    }
+
+    .btn:hover { opacity: 0.8; }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e2e8f0;
+      padding: 5px 10px;
+      margin: 5px;
+      border-radius: 10px;
+      font-size: 12px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>👩‍💻 منال معروف</h1>
+  <p>Software Engineer | System Analyst | Technical Instructor</p>
+  <a class="btn" href="mailto:manal.s.marouf88@gmail.com">📧 Email</a>
+  <a class="btn" href="https://wa.me/963992693846" target="_blank">💬 WhatsApp</a>
+  <a class="btn" href="#">📄 Download CV</a>
+</header>
+
+<section>
+  <h2>✨ About Me</h2>
+  <div class="card">
+    مهندسة معلوماتية بخبرة 12+ سنة في الأنظمة المصرفية والتأمين، مع خبرة قوية في التدريب والتعليم التقني. أدمج بين البرمجة، تحليل الأنظمة، والتدريس الاحترافي.
+  </div>
+</section>
+
+<section>
+  <h2>💼 Experience</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Banking Systems</h3>
+      <p>RTGS System + Banking Website (PHP)</p>
+    </div>
+    <div class="card">
+      <h3>Insurance Systems</h3>
+      <p>Health Insurance System (Java & Oracle)</p>
+    </div>
+    <div class="card">
+      <h3>Freelance Projects</h3>
+      <p>E-commerce + Landing Pages</p>
+    </div>
+    <div class="card">
+      <h3>Teaching</h3>
+      <p>Programming + Digital Marketing (Online University UAE)</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>🧩 Projects</h2>
+  <div class="grid">
+    <div class="card project">
+      <img src="https://picsum.photos/400/250?1">
+      <h3>RTGS System</h3>
+      <p>Bank transfer system</p>
+      <div class="tag">Java</div><div class="tag">Oracle</div>
+    </div>
+    <div class="card project">
+      <img src="https://picsum.photos/400/250?2">
+      <h3>E-commerce Store</h3>
+      <p>Online store for kids clothing</p>
+      <div class="tag">PHP</div>
+    </div>
+    <div class="card project">
+      <img src="https://picsum.photos/400/250?3">
+      <h3>Educational Platform</h3>
+      <p>Landing page for courses</p>
+      <div class="tag">UI/UX</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>🎓 Courses & Teaching</h2>
+  <div class="grid">
+    <div class="card">Scratch للأطفال</div>
+    <div class="card">Java / C++ / ASP.NET</div>
+    <div class="card">Digital Marketing</div>
+    <div class="card">Software Engineering</div>
+  </div>
+</section>
+
+<section>
+  <h2>🛠 Skills</h2>
+  <div class="grid">
+    <div class="card">Java</div>
+    <div class="card">C++</div>
+    <div class="card">ASP.NET</div>
+    <div class="card">PHP</div>
+    <div class="card">MySQL</div>
+    <div class="card">Oracle</div>
+    <div class="card">System Analysis</div>
+  </div>
+</section>
+
+<section>
+  <h2>⭐ Testimonials</h2>
+  <div class="grid">
+    <div class="card">"مدربة مميزة جداً وتشرح بأسلوب بسيط"</div>
+    <div class="card">"خبرة قوية في البرمجة والتحليل"</div>
+  </div>
+</section>
+
+<section>
+  <h2>📞 Contact</h2>
+  <div class="card" style="text-align:center;">
+    <p>Email: manal.s.marouf88@gmail.com</p>
+    <p>WhatsApp: +963992693846</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Manal Marouf
+</footer>
+
+</body>
+</html>
